@@ -11,44 +11,54 @@
         "medium": "https://lain.bgm.tv/r/800/pic/cover/l/a1/63/213759_Ug344.jpg",
         "common": "https://lain.bgm.tv/r/400/pic/cover/l/a1/63/213759_Ug344.jpg"
       },
-      "summary": "",
+      "summary": "　1960年1月15日にＮＨＫにて30分番組として放送された、国産初のＴＶアニメ番組（放映は１回きりであったため、「国産初の連続ＴＶアニメ番組」の座は、翌年放送開始の『インスタントヒストリー』に譲る）。内容としては、司会の中村メイコのトークを交えつつ、童話を原作とした３本のアニメ（『第三の皿』浜田広介・原作、『オッペルと象』宮沢賢治・原作、『眠い町』小川未明・原作）を放映するというもの。当時の新聞のテレビ覧では「中村メイコのジョッキー的おしゃべりと、三つの童話のアニメーション・フィルムをクロマキーでつなぐ新形式の名番組み」と紹介されていた。ちなみに本番組は日本のＴＶ番組で初めてクロマキー（合成技術）を用いた番組でもあるとされる。",
       "name": "新しい動画 3つのはなし",
       "name_cn": "新动画 三个故事",
       "tags": [
         {
           "name": "1960",
-          "count": 5,
-          "total_cont": 0
+          "count": 6,
+          "total_count": 233
         },
         {
-          "name": "日本",
-          "count": 4,
-          "total_cont": 0
+          "name": "短片",
+          "count": 5,
+          "total_count": 105098
         },
         {
           "name": "旧物",
           "count": 4,
-          "total_cont": 0
+          "total_count": 3756
         },
         {
-          "name": "短片",
+          "name": "日本",
           "count": 4,
-          "total_cont": 0
+          "total_count": 320033
+        },
+        {
+          "name": "TV",
+          "count": 3,
+          "total_count": 1455811
         },
         {
           "name": "日本动画",
           "count": 2,
-          "total_cont": 0
+          "total_count": 36253
         },
         {
-          "name": "TV",
+          "name": "小说改",
           "count": 2,
-          "total_cont": 0
+          "total_count": 169889
+        },
+        {
+          "name": "短片集",
+          "count": 1,
+          "total_count": 2815
         },
         {
           "name": "NHK",
           "count": 1,
-          "total_cont": 0
+          "total_count": 2370
         }
       ],
       "infobox": [
@@ -75,11 +85,11 @@
       ],
       "rating": {
         "rank": 0,
-        "total": 3,
+        "total": 4,
         "count": {
           "1": 0,
           "2": 0,
-          "3": 2,
+          "3": 3,
           "4": 0,
           "5": 1,
           "6": 0,
@@ -88,21 +98,23 @@
           "9": 0,
           "10": 0
         },
-        "score": 3.7
+        "score": 3.5
       },
       "total_episodes": 3,
       "collection": {
         "on_hold": 1,
         "dropped": 5,
-        "wish": 7,
-        "collect": 13,
-        "doing": 1
+        "wish": 5,
+        "collect": 14,
+        "doing": 0
       },
       "id": 213759,
       "eps": 3,
       "meta_tags": [
         "TV",
-        "日本"
+        "日本",
+        "小说改",
+        "短片集"
       ],
       "volumes": 0,
       "series": false,
@@ -113,6 +125,6 @@
     "persons": [],
     "characters": [],
     "subjects": [],
-    "updatedAt": "2026-05-03T12:30:40.711Z"
+    "updated_at": "2026-11-21T21:36:36.154Z"
   }
 ]

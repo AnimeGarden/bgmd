@@ -18,87 +18,87 @@
         {
           "name": "剧场版",
           "count": 3,
-          "total_cont": 0
-        },
-        {
-          "name": "日本动画",
-          "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "OVA",
-          "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "トムス・エンタテインメント",
-          "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "1981",
-          "count": 1,
-          "total_cont": 0
+          "total_count": 740059
         },
         {
           "name": "野沢那智",
           "count": 1,
-          "total_cont": 0
+          "total_count": 17
         },
         {
           "name": "TVSP",
           "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "80s",
-          "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "日本",
-          "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "TV",
-          "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "赛璐珞",
-          "count": 1,
-          "total_cont": 0
+          "total_count": 2006
         },
         {
           "name": "MonkeyPunch",
           "count": 1,
-          "total_cont": 0
+          "total_count": 11
         },
         {
-          "name": "西城秀樹",
+          "name": "赛璐珞",
           "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "三家本泰美",
-          "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "大原清秀",
-          "count": 1,
-          "total_cont": 0
+          "total_count": 1109
         },
         {
           "name": "神波史男",
           "count": 1,
-          "total_cont": 0
+          "total_count": 1
+        },
+        {
+          "name": "三家本泰美",
+          "count": 1,
+          "total_count": 1
+        },
+        {
+          "name": "西城秀樹",
+          "count": 1,
+          "total_count": 3
+        },
+        {
+          "name": "80s",
+          "count": 1,
+          "total_count": 663
+        },
+        {
+          "name": "1981",
+          "count": 1,
+          "total_count": 2027
         },
         {
           "name": "旧物",
           "count": 1,
-          "total_cont": 0
+          "total_count": 3720
+        },
+        {
+          "name": "大原清秀",
+          "count": 1,
+          "total_count": 1
+        },
+        {
+          "name": "TV",
+          "count": 1,
+          "total_count": 1451176
+        },
+        {
+          "name": "日本",
+          "count": 1,
+          "total_count": 317164
+        },
+        {
+          "name": "日本动画",
+          "count": 1,
+          "total_count": 36215
+        },
+        {
+          "name": "OVA",
+          "count": 1,
+          "total_count": 373346
+        },
+        {
+          "name": "トムス・エンタテインメント",
+          "count": 1,
+          "total_count": 944
         }
       ],
       "infobox": [
@@ -167,7 +167,7 @@
       "total_episodes": 1,
       "collection": {
         "on_hold": 1,
-        "dropped": 5,
+        "dropped": 6,
         "wish": 15,
         "collect": 8,
         "doing": 3
@@ -199,22 +199,6 @@
         ],
         "type": 1,
         "id": 942,
-        "eps": ""
-      },
-      {
-        "images": {
-          "small": "https://lain.bgm.tv/r/100/pic/crt/l/e9/8a/11301_prsn_TQq44.jpg",
-          "grid": "https://lain.bgm.tv/pic/crt/g/e9/8a/11301_prsn_TQq44.jpg",
-          "large": "https://lain.bgm.tv/pic/crt/l/e9/8a/11301_prsn_TQq44.jpg",
-          "medium": "https://lain.bgm.tv/r/400/pic/crt/l/e9/8a/11301_prsn_TQq44.jpg"
-        },
-        "name": "山内昇寿郎",
-        "relation": "原画",
-        "career": [
-          "producer"
-        ],
-        "type": 1,
-        "id": 11301,
         "eps": ""
       },
       {
@@ -474,6 +458,22 @@
         "type": 1,
         "id": 11616,
         "eps": ""
+      },
+      {
+        "images": {
+          "small": "https://lain.bgm.tv/r/100/pic/crt/l/e9/8a/11301_prsn_TQq44.jpg",
+          "grid": "https://lain.bgm.tv/pic/crt/g/e9/8a/11301_prsn_TQq44.jpg",
+          "large": "https://lain.bgm.tv/pic/crt/l/e9/8a/11301_prsn_TQq44.jpg",
+          "medium": "https://lain.bgm.tv/r/400/pic/crt/l/e9/8a/11301_prsn_TQq44.jpg"
+        },
+        "name": "山内昇寿郎",
+        "relation": "原画",
+        "career": [
+          "producer"
+        ],
+        "type": 1,
+        "id": 11301,
+        "eps": ""
       }
     ],
     "characters": [],
@@ -487,12 +487,12 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/db/07/454739_nZmdd.jpg"
         },
         "name": "姿三四郎",
-        "name_cn": "",
+        "name_cn": "姿三四郎",
         "relation": "三次元",
         "type": 6,
         "id": 454739
       }
     ],
-    "updatedAt": "2026-05-03T12:29:38.158Z"
+    "updated_at": "2026-11-21T15:43:15.676Z"
   }
 ]
