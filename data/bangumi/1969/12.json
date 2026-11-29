@@ -18,72 +18,77 @@
         {
           "name": "TV",
           "count": 8,
-          "total_cont": 0
+          "total_count": 1457622
         },
         {
           "name": "1969",
           "count": 7,
-          "total_cont": 0
+          "total_count": 410
         },
         {
           "name": "生肉",
           "count": 4,
-          "total_cont": 0
+          "total_count": 124
+        },
+        {
+          "name": "漫画改",
+          "count": 4,
+          "total_count": 899262
         },
         {
           "name": "体育",
           "count": 4,
-          "total_cont": 0
-        },
-        {
-          "name": "漫画改",
-          "count": 3,
-          "total_cont": 0
+          "total_count": 5115
         },
         {
           "name": "bilibili",
           "count": 2,
-          "total_cont": 0
+          "total_count": 3558
         },
         {
           "name": "旧物",
           "count": 2,
-          "total_cont": 0
+          "total_count": 3759
         },
         {
           "name": "运动",
           "count": 1,
-          "total_cont": 0
+          "total_count": 62992
         },
         {
           "name": "日本动画",
           "count": 1,
-          "total_cont": 0
+          "total_count": 36274
+        },
+        {
+          "name": "东京movie",
+          "count": 1,
+          "total_count": 309
         },
         {
           "name": "日本",
           "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "根性体育",
-          "count": 1,
-          "total_cont": 0
+          "total_count": 320620
         },
         {
           "name": "搜酷",
           "count": 1,
-          "total_cont": 0
+          "total_count": 11
         },
         {
           "name": "602年代",
           "count": 1,
-          "total_cont": 0
+          "total_count": 1
+        },
+        {
+          "name": "根性体育",
+          "count": 1,
+          "total_count": 13
         },
         {
           "name": "暂无字幕",
           "count": 1,
-          "total_cont": 0
+          "total_count": 37
         }
       ],
       "infobox": [
@@ -120,7 +125,7 @@
         },
         {
           "key": "导演",
-          "value": "黒川文男、岡部英二、吉田茂承、竹内啓雄"
+          "value": "黒川文男、岡部英二、吉田茂承[吉田しげつぐ]、竹内啓雄"
         },
         {
           "key": "制作协力",
@@ -154,11 +159,11 @@
       },
       "total_episodes": 104,
       "collection": {
-        "on_hold": 10,
-        "dropped": 7,
-        "wish": 39,
+        "on_hold": 12,
+        "dropped": 8,
+        "wish": 41,
         "collect": 13,
-        "doing": 5
+        "doing": 6
       },
       "id": 53773,
       "eps": 104,
@@ -336,6 +341,23 @@
       },
       {
         "images": {
+          "small": "https://lain.bgm.tv/r/100/pic/crt/l/9e/b4/886_prsn_E8L59.jpg",
+          "grid": "https://lain.bgm.tv/pic/crt/g/9e/b4/886_prsn_E8L59.jpg",
+          "large": "https://lain.bgm.tv/pic/crt/l/9e/b4/886_prsn_E8L59.jpg",
+          "medium": "https://lain.bgm.tv/r/400/pic/crt/l/9e/b4/886_prsn_E8L59.jpg"
+        },
+        "name": "渡辺岳夫",
+        "relation": "音乐",
+        "career": [
+          "producer",
+          "artist"
+        ],
+        "type": 1,
+        "id": 886,
+        "eps": ""
+      },
+      {
+        "images": {
           "small": "https://lain.bgm.tv/r/100/pic/crt/l/11/b9/556_prsn_anidb.jpg",
           "grid": "https://lain.bgm.tv/pic/crt/g/11/b9/556_prsn_anidb.jpg",
           "large": "https://lain.bgm.tv/pic/crt/l/11/b9/556_prsn_anidb.jpg",
@@ -396,39 +418,6 @@
         ],
         "type": 1,
         "id": 26831,
-        "eps": ""
-      },
-      {
-        "images": {
-          "small": "https://lain.bgm.tv/r/100/pic/crt/l/9e/b4/886_prsn_E8L59.jpg",
-          "grid": "https://lain.bgm.tv/pic/crt/g/9e/b4/886_prsn_E8L59.jpg",
-          "large": "https://lain.bgm.tv/pic/crt/l/9e/b4/886_prsn_E8L59.jpg",
-          "medium": "https://lain.bgm.tv/r/400/pic/crt/l/9e/b4/886_prsn_E8L59.jpg"
-        },
-        "name": "渡辺岳夫",
-        "relation": "音乐",
-        "career": [
-          "producer",
-          "artist"
-        ],
-        "type": 1,
-        "id": 886,
-        "eps": ""
-      },
-      {
-        "images": {
-          "small": "https://lain.bgm.tv/r/100/pic/crt/l/55/0b/876_prsn_Vn5nv.jpg",
-          "grid": "https://lain.bgm.tv/pic/crt/g/55/0b/876_prsn_Vn5nv.jpg",
-          "large": "https://lain.bgm.tv/pic/crt/l/55/0b/876_prsn_Vn5nv.jpg",
-          "medium": "https://lain.bgm.tv/r/400/pic/crt/l/55/0b/876_prsn_Vn5nv.jpg"
-        },
-        "name": "田村多津夫",
-        "relation": "脚本",
-        "career": [
-          "producer"
-        ],
-        "type": 1,
-        "id": 876,
         "eps": ""
       },
       {
@@ -497,22 +486,6 @@
       },
       {
         "images": {
-          "small": "https://lain.bgm.tv/r/100/pic/crt/l/dd/74/2824_prsn_x81E5.jpg",
-          "grid": "https://lain.bgm.tv/pic/crt/g/dd/74/2824_prsn_x81E5.jpg",
-          "large": "https://lain.bgm.tv/pic/crt/l/dd/74/2824_prsn_x81E5.jpg",
-          "medium": "https://lain.bgm.tv/r/400/pic/crt/l/dd/74/2824_prsn_x81E5.jpg"
-        },
-        "name": "吉田しげつぐ",
-        "relation": "导演",
-        "career": [
-          "producer"
-        ],
-        "type": 1,
-        "id": 2824,
-        "eps": ""
-      },
-      {
-        "images": {
           "small": "https://lain.bgm.tv/r/100/pic/crt/l/4a/21/1204_prsn_RIViC.jpg",
           "grid": "https://lain.bgm.tv/pic/crt/g/4a/21/1204_prsn_RIViC.jpg",
           "large": "https://lain.bgm.tv/pic/crt/l/4a/21/1204_prsn_RIViC.jpg",
@@ -525,22 +498,6 @@
         ],
         "type": 1,
         "id": 1204,
-        "eps": ""
-      },
-      {
-        "images": {
-          "small": "",
-          "grid": "",
-          "large": "",
-          "medium": ""
-        },
-        "name": "岡部英二",
-        "relation": "导演",
-        "career": [
-          "producer"
-        ],
-        "type": 1,
-        "id": 2679,
         "eps": ""
       },
       {
@@ -573,6 +530,70 @@
         ],
         "type": 2,
         "id": 3261,
+        "eps": ""
+      },
+      {
+        "images": {
+          "small": "https://lain.bgm.tv/r/100/pic/crt/l/55/0b/876_prsn_Vn5nv.jpg",
+          "grid": "https://lain.bgm.tv/pic/crt/g/55/0b/876_prsn_Vn5nv.jpg",
+          "large": "https://lain.bgm.tv/pic/crt/l/55/0b/876_prsn_Vn5nv.jpg",
+          "medium": "https://lain.bgm.tv/r/400/pic/crt/l/55/0b/876_prsn_Vn5nv.jpg"
+        },
+        "name": "田村多津夫",
+        "relation": "脚本",
+        "career": [
+          "producer"
+        ],
+        "type": 1,
+        "id": 876,
+        "eps": ""
+      },
+      {
+        "images": {
+          "small": "https://lain.bgm.tv/r/100/pic/crt/l/dd/74/2824_prsn_x81E5.jpg",
+          "grid": "https://lain.bgm.tv/pic/crt/g/dd/74/2824_prsn_x81E5.jpg",
+          "large": "https://lain.bgm.tv/pic/crt/l/dd/74/2824_prsn_x81E5.jpg",
+          "medium": "https://lain.bgm.tv/r/400/pic/crt/l/dd/74/2824_prsn_x81E5.jpg"
+        },
+        "name": "吉田しげつぐ",
+        "relation": "导演",
+        "career": [
+          "producer"
+        ],
+        "type": 1,
+        "id": 2824,
+        "eps": ""
+      },
+      {
+        "images": {
+          "small": "",
+          "grid": "",
+          "large": "",
+          "medium": ""
+        },
+        "name": "岡部英二",
+        "relation": "导演",
+        "career": [
+          "producer"
+        ],
+        "type": 1,
+        "id": 2679,
+        "eps": ""
+      },
+      {
+        "images": {
+          "small": "",
+          "grid": "",
+          "large": "",
+          "medium": ""
+        },
+        "name": "鹿島恒保",
+        "relation": "原画",
+        "career": [
+          "producer"
+        ],
+        "type": 1,
+        "id": 95558,
         "eps": ""
       }
     ],
@@ -710,7 +731,7 @@
         "id": 614150
       }
     ],
-    "updatedAt": "2026-05-03T12:15:06.792Z"
+    "updated_at": "2026-11-28T09:31:11.272Z"
   },
   {
     "id": 274332,
@@ -731,47 +752,47 @@
         {
           "name": "剧场版",
           "count": 3,
-          "total_cont": 0
+          "total_count": 741535
         },
         {
           "name": "1969",
           "count": 2,
-          "total_cont": 0
-        },
-        {
-          "name": "アニメ映画",
-          "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "長浜忠夫",
-          "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "井上真樹夫",
-          "count": 1,
-          "total_cont": 0
-        },
-        {
-          "name": "古谷徹",
-          "count": 1,
-          "total_cont": 0
+          "total_count": 410
         },
         {
           "name": "日本",
           "count": 1,
-          "total_cont": 0
+          "total_count": 319793
         },
         {
           "name": "日本动画",
           "count": 1,
-          "total_cont": 0
+          "total_count": 36250
+        },
+        {
+          "name": "長浜忠夫",
+          "count": 1,
+          "total_count": 112
+        },
+        {
+          "name": "井上真樹夫",
+          "count": 1,
+          "total_count": 61
+        },
+        {
+          "name": "古谷徹",
+          "count": 1,
+          "total_count": 137
         },
         {
           "name": "東京ムービー",
           "count": 1,
-          "total_cont": 0
+          "total_count": 306
+        },
+        {
+          "name": "アニメ映画",
+          "count": 1,
+          "total_count": 2885
         }
       ],
       "infobox": [
@@ -808,7 +829,7 @@
       "total_episodes": 0,
       "collection": {
         "on_hold": 1,
-        "dropped": 4,
+        "dropped": 5,
         "wish": 3,
         "collect": 4,
         "doing": 1
@@ -924,6 +945,6 @@
         "id": 41983
       }
     ],
-    "updatedAt": "2026-05-03T12:35:54.454Z"
+    "updated_at": "2026-11-27T00:32:13.434Z"
   }
 ]
